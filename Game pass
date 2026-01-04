@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Loja Roblox</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #1e293b;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 20px;
+    }
+    .produto {
+      background: #1e293b;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 15px;
+    }
+    .produto h3 {
+      margin: 0;
+    }
+    a.botao {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #22c55e;
+      color: #000;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>🎮 Loja Roblox</h1>
+  <p>Compre meus Game Pass oficiais</p>
+</header><section>
+  <div class="produto">
+    <h3>🔥 Game Pass VIP</h3>
+    <p>Benefícios exclusivos dentro do jogo</p>
+    <p><strong>Preço:</strong> 50 Robux</p>
+    <a class="botao" href="https://www.roblox.com/game-pass/SEU_ID" target="_blank">Comprar no Roblox</a>
+  </div>  <div class="produto">
+    <h3>💎 Game Pass Premium</h3>
+    <p>Acesso total + bônus especiais</p>
+    <p><strong>Preço:</strong> 100 Robux</p>
+    <a class="botao" href="https://www.roblox.com/game-pass/SEU_ID" target="_blank">Comprar no Roblox</a>
+  </div>
+</section><footer>
+  <p>Este site segue as regras da Roblox. Pagamento feito apenas dentro da plataforma.</p>
+</footer></body>
+</html>
